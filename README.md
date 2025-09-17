@@ -1,6 +1,6 @@
 # Mastermind
 
-A C++ implementation of the classic code-breaking game Mastermind.
+A C implementation of the classic code-breaking game Mastermind.
 
 ## Features
 
